@@ -1,0 +1,1 @@
+Add your uploaded logo/tow photos into images folder if missing.
